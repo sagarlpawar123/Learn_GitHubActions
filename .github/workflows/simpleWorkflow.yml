@@ -1,0 +1,17 @@
+name: workflow overview
+
+on:
+  workflow_dispatch:
+
+jobs:
+  a_simple_job:
+    name: My simple job name 
+    runs-on: ubuntu-latest
+    steps:
+      - name: name of my step
+        id: stepId
+        run: echo "This is first step you can not do anything normally running on shell script"
+      - name: step with another shell 
+        id: shellStep
+        shell: python
+        run: print("This step is using python shell")
