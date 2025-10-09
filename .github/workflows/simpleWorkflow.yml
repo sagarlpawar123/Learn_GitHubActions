@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: name of my step
         id: stepId
-        run: echo "This is first step you can not do anything normally running on shell script"
+        run: echo "$? --> last command succesfully run"
       - name: step with another shell 
         id: shellStep
         shell: python
